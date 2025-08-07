@@ -96,10 +96,10 @@ Experience the full capabilities with our interactive dashboard featuring:
 1. **Download the library files:**
    ```bash
    # Download the main library
-   curl -O https://raw.githubusercontent.com/yourusername/advanced-mouse-tracker/main/mouse-tracker.js
+   curl -O https://raw.githubusercontent.com/Donrskbb/advanced-mouse-tracker/main/mouse-tracker.js
    
    # Optional: Download the dashboard (for testing)
-   curl -O https://raw.githubusercontent.com/yourusername/advanced-mouse-tracker/main/dashboard.html
+   curl -O https://raw.githubusercontent.com/Donrskbb/advanced-mouse-tracker/main/dashboard.html
    ```
 
 2. **Include in your HTML:**
