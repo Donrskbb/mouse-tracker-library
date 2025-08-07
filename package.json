@@ -1,0 +1,53 @@
+{
+  "name": "mouse-tracker-library",
+  "version": "1.0.0",
+  "description": "A comprehensive JavaScript library for tracking mouse movements and user interactions on websites",
+  "main": "mouse-tracker.js",
+  "files": [
+    "mouse-tracker.js",
+    "mouse-tracker.min.js",
+    "README.md",
+    "example.html",
+    "demo.html"
+  ],
+  "scripts": {
+    "dev": "http-server -p 8080 -o",
+    "demo": "http-server -p 8080 -o demo.html",
+    "example": "http-server -p 8080 -o example.html",
+    "build": "echo 'Build process for minification would go here'",
+    "test": "echo 'Test suite would go here'"
+  },
+  "keywords": [
+    "mouse-tracking",
+    "user-analytics",
+    "ux-research",
+    "heatmap",
+    "mouse-movement",
+    "click-tracking",
+    "user-behavior",
+    "web-analytics",
+    "interaction-tracking",
+    "ab-testing"
+  ],
+  "author": "Library Creator",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Donrskbb/mouse-tracker-library.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Donrskbb/mouse-tracker-library/issues"
+  },
+  "homepage": "https://github.com/Donrskbb/mouse-tracker-library#readme",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
